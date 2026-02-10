@@ -33,6 +33,7 @@ def string_distance(s1, s2):
         distance += 12 * (len2 - len1)
         s2 = s2[:len1]
     
+    # Distance between characters
     for i in range(len(s1)):
         distance += letter_distance(s1[i], s2[i])
     
